@@ -1,47 +1,54 @@
-<div align="center">
-<img src="https://user-images.githubusercontent.com/58837451/194307228-6f7556d6-d511-4f66-9845-6bf1f6ecdf87.png"/>
-
-</div>
-
-<h1 align="center">Hello Visitor 👋 Kylix Here!</h1>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kylixeza&label=Profile%20views&color=0e75b6&style=flat" alt="kylixeza" /> </p>
-
-- 🌱 I’m currently learning **Android Development**
-
-- 📫 Reach me at **kylixeza.dev@gmail.com**
-
-- ⚡ Fun fact **I don't even know how was the right way to spell my first name**
-
-
-<h2 align="left">Languages and Tools <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" height="50px"> </h2>
-<p align="left"> 
-  <a href="https://developer.android.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" height="50px"/> </a> 
-  <a href="https://circleci.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/circleci/circleci-icon.svg" alt="circleci" width="40" height="40"/> </a>
-  <a href="https://firebase.google.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> 
-  <a href="https://kotlinlang.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> 
-  <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> 
-  <a href="https://ktor.io" target="_blank"> <img src="https://raw.githubusercontent.com/gilbarbara/logos/92bb74e98bca1ea1ad794442676ebc4e75038adc/logos/ktor-icon.svg" alt="ktor" width="40" height="40"/> </a> 
-  <a href="https://flutter.dev" target="_blank"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a>
-  <a href="https://www.postgresql.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/postgresql/postgresql-icon.svg" alt="postgresql" width="40" height="40"/> </a>
-  <a href="https://www.apple.com/id/swift/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/swift/swift-icon.svg" alt="swift" width="40" height="40"/> </a><a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="heroku" width="40" height="40"/> </a>
+<p align="center">
+  <a href="https://kylixeza.my.id">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.webp" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.webp" />
+      <img alt="Kylix Eza Saputra, Lead Mobile Developer in Jakarta building Android, Flutter, and Compose Multiplatform apps" src="./assets/hero-light.webp" width="100%" />
+    </picture>
+  </a>
 </p>
 
-<h2 align="left">My Github Statistics <img src = "https://media.giphy.com/media/RVWSqOsgDAq0W3051o/giphy.gif" height="50px"> </h2>
-<p>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=kylixeza&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=kylixeza&layout=compact&langs_count=8&theme=dark"/>
+<p align="center">
+  <a href="https://kylixeza.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.webp" /><img alt="kylixeza.my.id" src="./assets/btn-portfolio-light.webp" width="142" /></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/kylixezasaputra/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.webp" /><img alt="LinkedIn" src="./assets/btn-linkedin-light.webp" width="108" /></picture></a>&nbsp;&nbsp;<a href="mailto:kylixeza.dev@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.webp" /><img alt="Email kylixeza.dev@gmail.com" src="./assets/btn-email-light.webp" width="77" /></picture></a>&nbsp;&nbsp;<a href="https://kylixeza.my.id/docs/cv.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-cv-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-cv-light.webp" /><img alt="Download CV" src="./assets/btn-cv-light.webp" width="128" /></picture></a>
 </p>
 
-<h2 align"left">Badge <img src = "https://media.giphy.com/media/45mXi5HkdggxfT5Fm3/giphy.gif" height="50px"> </h2>
-<p>
-  <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/56243762">
+### Selected work
 
-
-<h2 align="left">Connect with me <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' height="50px"></h2>
-<p align="left">
-<a href="https://linkedin.com/in/kylix-eza-saputra-1bb1b7192" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kylix-eza-saputra-1bb1b7192" height="30" width="40" /></a>
-<a href="https://instagram.com/k_ylix" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="k_ylix" height="30" width="40" /></a>
-<a href="https://medium.com/@kylixeza" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@loilyxtra" height="30" width="40" /></a>
-<a href="https://discord.gg/#Kylix3272" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="#Kylix3272" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=id.pammineral.slamet&amp;pcampaignid=web_share"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-slamet-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-slamet-light.webp" /><img alt="Slamet, Flutter enterprise safety app for PT PAM Mineral Tbk" src="./assets/card-slamet-light.webp" width="408" /></picture></a>&nbsp;&nbsp;<a href="https://play.google.com/store/apps/details?id=com.indokordsa.app&amp;pcampaignid=web_share"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-semar-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-semar-light.webp" /><img alt="Semar, Flutter enterprise SHE management app for PT Indo Kordsa Tbk" src="./assets/card-semar-light.webp" width="408" /></picture></a>
 </p>
+
+<p align="center">
+  <a href="https://apps.apple.com/id/app/nembayu/id6444177178"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-nembayu-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-nembayu-light.webp" /><img alt="Nembayu, Flutter public safety reporting app for PT Kideco Jaya Agung" src="./assets/card-nembayu-light.webp" width="408" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/kylixeza/beu-cmp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-beu-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-beu-light.webp" /><img alt="Beu, Compose Multiplatform Indonesian recipe app with on-device image classification" src="./assets/card-beu-light.webp" width="408" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/kylixeza/firetor"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-firetor-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-firetor-light.webp" /><img alt="Firetor, open-source Ktor server plugin for Firebase Admin" src="./assets/card-firetor-light.webp" width="408" /></picture></a>&nbsp;&nbsp;<a href="https://play.google.com/store/apps/details?id=com.littlebrainboosters.dopalearn"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-dopalearn-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-dopalearn-light.webp" /><img alt="Dopalearn, Android kids video-learning app for Little Brain Boosters" src="./assets/card-dopalearn-light.webp" width="408" /></picture></a>
+</p>
+
+<p align="center">
+  <sub>App Store mirrors: <a href="https://apps.apple.com/id/app/slamet/id6670607085">Slamet</a> &nbsp;·&nbsp; <a href="https://apps.apple.com/id/app/semar/id6446005830">Semar</a> &nbsp;·&nbsp; <a href="https://apps.apple.com/id/app/dopalearn/id1542507323">Dopalearn</a> &nbsp;·&nbsp; Also shipped: <strong>SoulMath</strong> (<a href="https://drive.google.com/file/d/1dPQjRZfaZ3zstNcghVf96l50oKQu8crz/view?usp=sharing">Indonesian IP Patent</a>)</sub>
+</p>
+
+### Stack & recognition
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/panel-stack-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="./assets/panel-stack-light.webp" /><img alt="Core stack: Mobile (Kotlin, Native Android, Jetpack Compose, Compose Multiplatform, Flutter), Backend and Cloud (Ktor, Firebase, PostgreSQL, Google Cloud), On-device and Craft (TensorFlow Lite, Modularization, Clean Architecture, CI/CD)" src="./assets/panel-stack-light.webp" width="408" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/panel-credentials-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="./assets/panel-credentials-light.webp" /><img alt="Credentials and recognition: Best Graduate FILKOM and University of Brawijaya 2024, J-PTIIK 2024 journal publication, SoulMath Indonesian IP Patent 2023, and Google Certified Associate Android Developer 2022" src="./assets/panel-credentials-light.webp" width="408" /></picture>
+</p>
+
+<p align="center">
+  <sub><a href="https://www.credential.net/cc14d1ac-f6fb-46d5-8c17-9850b1d304bc">Verify Google AAD</a> &nbsp;·&nbsp; <a href="https://drive.google.com/file/d/1dPQjRZfaZ3zstNcghVf96l50oKQu8crz/view?usp=sharing">SoulMath Patent</a> &nbsp;·&nbsp; <a href="https://j-ptiik.ub.ac.id/index.php/j-ptiik/article/view/13913">J-PTIIK Paper</a> &nbsp;·&nbsp; <a href="https://www.detik.com/edu/edutainment/d-7700021/terinspirasi-ibu-jualan-soto-alumnus-top-ub-ini-buat-aplikasi-kuliner-nusantara">detikEdu Feature</a></sub>
+</p>
+
+<details>
+<summary>Competitions and earlier press</summary>
+
+- **1st Winner**, INTENTION (App & Web Dev), IFEST, University of Padjadjaran (2021)
+- **1st Winner**, App Innovation HOLOGY 5.0, University of Brawijaya (2022)
+- **9th Place**, Varsity Hackathon, Universiti Sains Malaysia (2022)
+- **3rd Place**, 8th Closer Hackathon, Telkom University (2022)
+- **Prasetya UB (Nov 2023)**: [FILKOM UB develops SoulMath learning app for students with special needs](https://prasetya.ub.ac.id/filkom-ub-hasilkan-aplikasi-untuk-pembelajaran-anak-berkebutuhan-khusus-abk-tunagrahita-di-smkn-2-malang/)
+- **Prasetya UB (Jan 2023)**: [Introducing Google Solution Challenge to FILKOM students](https://prasetya.ub.ac.id/kenalkan-google-solution-challenge-pada-mahasiswa-filkom-gdsc-ub-selenggarakan-info-session/)
+- **GDSC UB (Nov 2021)**: [TechSeries workshop on Kotlin 101](https://medium.com/developer-student-club-universitas-brawijaya/gdsc-ub-2021-the-threshold-of-a-new-age-154496f6916e)
+
+</details>
